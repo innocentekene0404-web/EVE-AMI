@@ -1,0 +1,59 @@
+{
+  "name": "ReconciliationRecord",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "meter_id": {
+      "type": "string"
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "period_start": {
+      "type": "string",
+      "format": "date"
+    },
+    "period_end": {
+      "type": "string",
+      "format": "date"
+    },
+    "units_purchased": {
+      "type": "number"
+    },
+    "units_consumed": {
+      "type": "number"
+    },
+    "remaining_credit": {
+      "type": "number"
+    },
+    "variance": {
+      "type": "number"
+    },
+    "variance_percent": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "balanced",
+        "warning",
+        "critical"
+      ],
+      "default": "balanced"
+    },
+    "token_numbers": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "meter_id",
+    "tenant_id",
+    "period_start",
+    "period_end"
+  ]
+}

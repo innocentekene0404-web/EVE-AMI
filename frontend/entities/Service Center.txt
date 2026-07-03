@@ -1,0 +1,40 @@
+{
+  "name": "ServiceCenter",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "district_id": {
+      "type": "string"
+    },
+    "center_name": {
+      "type": "string"
+    },
+    "center_code": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "contact_person": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "center_name",
+    "center_code",
+    "tenant_id"
+  ]
+}

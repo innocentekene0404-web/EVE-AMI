@@ -1,0 +1,64 @@
+{
+  "name": "MeterEvent",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "meter_id": {
+      "type": "string"
+    },
+    "customer_id": {
+      "type": "string"
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "cover_open",
+        "magnetic_attack",
+        "reverse_energy",
+        "tamper_event",
+        "low_credit",
+        "communication_failure",
+        "meter_offline",
+        "power_outage",
+        "phase_failure",
+        "voltage_sag",
+        "clock_error"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "info",
+        "warning",
+        "high",
+        "critical"
+      ],
+      "default": "warning"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "description": {
+      "type": "string"
+    },
+    "is_resolved": {
+      "type": "boolean",
+      "default": false
+    },
+    "resolved_by": {
+      "type": "string"
+    },
+    "resolved_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "meter_id",
+    "event_type",
+    "tenant_id"
+  ]
+}

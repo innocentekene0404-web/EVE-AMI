@@ -1,0 +1,36 @@
+{
+  "name": "MeterType",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "type_name": {
+      "type": "string"
+    },
+    "type_code": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "phases": {
+      "type": "number"
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "type_name",
+    "type_code"
+  ]
+}

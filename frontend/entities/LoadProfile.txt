@@ -1,0 +1,44 @@
+{
+  "name": "LoadProfile",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "meter_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "interval_minutes": {
+      "type": "number",
+      "enum": [
+        15,
+        30,
+        60
+      ]
+    },
+    "energy_kwh": {
+      "type": "number"
+    },
+    "voltage": {
+      "type": "number"
+    },
+    "current": {
+      "type": "number"
+    },
+    "power_factor": {
+      "type": "number"
+    },
+    "demand_kw": {
+      "type": "number"
+    }
+  },
+  "required": [
+    "meter_id",
+    "tenant_id",
+    "timestamp"
+  ]
+}

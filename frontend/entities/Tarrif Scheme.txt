@@ -1,0 +1,47 @@
+{
+  "name": "TariffScheme",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "scheme_name": {
+      "type": "string"
+    },
+    "scheme_code": {
+      "type": "string"
+    },
+    "tariff_class": {
+      "type": "string"
+    },
+    "rate_per_kwh": {
+      "type": "number"
+    },
+    "fixed_charge": {
+      "type": "number"
+    },
+    "currency": {
+      "type": "string",
+      "default": "NGN"
+    },
+    "effective_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "scheme_name",
+    "scheme_code"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "BusinessDistrict",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "region_id": {
+      "type": "string"
+    },
+    "district_name": {
+      "type": "string"
+    },
+    "district_code": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "district_name",
+    "district_code",
+    "tenant_id"
+  ]
+}

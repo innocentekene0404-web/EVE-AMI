@@ -1,0 +1,45 @@
+{
+  "name": "FirmwareVersion",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "version_number": {
+      "type": "string"
+    },
+    "device_type": {
+      "type": "string",
+      "enum": [
+        "meter",
+        "concentrator"
+      ]
+    },
+    "manufacturer": {
+      "type": "string"
+    },
+    "release_notes": {
+      "type": "string"
+    },
+    "file_url": {
+      "type": "string"
+    },
+    "is_latest": {
+      "type": "boolean",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "released",
+        "deprecated"
+      ],
+      "default": "draft"
+    }
+  },
+  "required": [
+    "version_number",
+    "device_type"
+  ]
+}

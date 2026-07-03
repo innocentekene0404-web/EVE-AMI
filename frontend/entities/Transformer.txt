@@ -1,0 +1,47 @@
+{
+  "name": "Transformer",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "transformer_name": {
+      "type": "string"
+    },
+    "transformer_code": {
+      "type": "string"
+    },
+    "capacity_kva": {
+      "type": "number"
+    },
+    "location": {
+      "type": "string"
+    },
+    "gps_lat": {
+      "type": "number"
+    },
+    "gps_lng": {
+      "type": "number"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "faulty"
+      ],
+      "default": "active"
+    },
+    "feeder": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "transformer_name",
+    "transformer_code",
+    "tenant_id"
+  ]
+}

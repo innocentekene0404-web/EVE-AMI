@@ -1,0 +1,31 @@
+{
+  "name": "Region",
+  "type": "object",
+  "properties": {
+    "tenant_id": {
+      "type": "string"
+    },
+    "region_name": {
+      "type": "string"
+    },
+    "region_code": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive"
+      ],
+      "default": "active"
+    }
+  },
+  "required": [
+    "region_name",
+    "region_code",
+    "tenant_id"
+  ]
+}
